@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P2Pflip</title>
+    <script src="/Personal_drill/JavaScript/script.js"></script>
+    <!-- <script src="https://cdn.tailwindcss.com"></script> -->
+</head>
+<style>
+*{
+    box-sizing: border-box;
+    margin: 0;
+    color: white;
+}
+.container {
+    background-color: #012f5f;
+}
+.header {
+    display: flex;
+    justify-content: space-between;
+    /* flex-wrap: wrap; */
+    padding: 15px 25px;
+    align-items: center;
+    background: radial-gradient(circle at 25% 30%, #909910, #012d5c);
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+    border-radius: 50px;
+    position: relative;
+    top: 10px;
+    margin: 0 10px;
+    gap: 10px;
+}
+.logo {
+    background-color: rgb(221, 221, 12);
+    align-items: center;
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+    border-radius: 50px;
+    padding: 5px 20px;
+    /* width: 30%; */
+}
+.value {
+    display: flex;
+    justify-content: space-around;
+    /* flex-wrap: wrap; */
+    gap: 10px;
+    background-color: #53cef7;
+    align-items: center;
+    border-radius: 50px;
+    box-shadow: 0 0 14px rgba(0, 183, 255, 0.4), inset 0 1px 4px rgba(255,255,255,0.3);
+    padding: 5px 10px;
+    /* width: 30%; */
+    font-weight: bold;
+    font-family: sans-serif;
+}
+.naira {
+    background-color: rgb(9, 212, 111);
+    padding: 3px 8px;
+    border-radius: 50px;
+    color: black;
+    font-weight: bold;
+}
+.gear {
+    font-size: 30px;
+}
+.username {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin: 50px;
+    font-weight: 500;
+    font-size: 25px;
+}
+.card_container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+    align-self: center;
+    margin: 0 auto;
+}
+.column {
+    margin: 0 auto;    
+}
+.cards {
+    background: linear-gradient(to left, rgba(0, 191, 255, 0.6), transparent);
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.5);
+    padding: 10px 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+</style>
+<body class="container">
+    <div class="header">
+        <div class="logo">
+            <img src="logo.png" alt="logo" width="100px">
+        </div>
+        <div class="value">
+            <div class="naira">
+                ₦
+            </div>
+            <div>
+                9,999.99
+            </div>
+            <div class="gear">
+                ⚙️
+            </div>
+        </div>
+    </div>
+    <h1 class="username">
+        Hello Faith,
+    </h1>
+    <div class="card_container">
+        <div class="column">
+            <div class="cards">
+                <img src="heads.png" height="70vh">
+                <p>Start New Game</p>
+               </div> <br> <br>
+            <div class="cards">
+                <img src="wallet.png" height="70vh">
+                <p>Deposit Funds</p>
+            </div> <br> <br>
+            <div class="cards">
+                <img src="games.png" height="70vh">
+                <p>My Games</p>
+            </div> <br> <br>
+        </div>
+            <div class="column">
+                <div class="cards">
+                    <img src="lobby.png" height="70vh">
+                    <p>Game Lobby</p>
+                </div> <br> <br>
+                <div class="cards">
+                    <img src="withdraw.png" height="70vh">
+                    <p>Withdraw Funds</p>
+                </div> <br> <br>
+                <div class="cards">
+                    <img src="transaction.png" height="70vh">
+                    <p>My Transactions</p>
+                </div>
+            </div>
+        </div>
+</body>
+</html>
